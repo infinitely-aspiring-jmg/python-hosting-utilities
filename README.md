@@ -7,13 +7,13 @@ My Python Website hosting utilities.
 Convert an MP4 file to GIF with:
 
 ```bash
-python3 hosting_utilities/mp4_to_gif.py path/to/input.mp4 -o path/to/output.gif
+python3 -m hosting_utilities.mp4_to_gif path/to/input.mp4 -o path/to/output.gif
 ```
 
 Useful options:
 
 ```bash
-python3 hosting_utilities/mp4_to_gif.py input.mp4 --fps 10 --width 360 --start 2.5 --duration 4
+python3 -m hosting_utilities.mp4_to_gif input.mp4 --fps 10 --width 360 --start 2.5 --duration 4
 ```
 
 Notes:
